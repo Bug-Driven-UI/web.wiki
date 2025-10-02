@@ -24,7 +24,7 @@ Backend-driven UI - подход к описанию интерфейсов, п�
 - бэкенд разработчик добавляет бизнес логику и работу с АПИ;
 - любой другой человек (аналитик, мэнеджер и тд), используя подготовленные части, создает готовые экраны.
 
-<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/5596bde9-3f44-4233-b440-6e5bd1a18d5c" />
+<img  alt="image" src="https://github.com/user-attachments/assets/5596bde9-3f44-4233-b440-6e5bd1a18d5c" />
 
 
 
