@@ -22,12 +22,12 @@ Backend-driven UI - подход описание интерфейсов, при
 3. Dynamic column/row - принимают шаблон, который будет рендериться для массива данных с API.
 4. Stateful component - компонент для реализации условной логики, принимает условия и соответствующие дочерние компоненты.
 
-<img alt="mapping and schema" src="https://github.com/user-attachments/assets/bcf516d9-77a5-4504-9e22-482657f35100" />
+<img alt="screen components" src="https://github.com/user-attachments/assets/2a6ffb44-dc9c-4e54-a246-f4a8cc791e85" />
 
 # Описание контрактов с внешними API
 
 Контракты описываются с помощью JSON editor, в нем предлагается заполнить JSON схему для модели данных с подсказками едитора, с которым будет работать экран (левая часть скрина).
 Чтобы привести к данному виду данные пришедшие с внешнего API предлагается использовать JavaScript editor для написания маппинг скрипта (права часть скрина). В нем есть возможность прописывать бизнес логику, например по расчету скидки или других расчетов.
 
-<img src="https://github.com/user-attachments/assets/00aeb832-56b6-4637-a7e9-a69cbf78d28c" />
+<img alt="mapping and schema" src="https://github.com/user-attachments/assets/bcf516d9-77a5-4504-9e22-482657f35100" />
 
