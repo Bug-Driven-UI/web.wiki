@@ -26,8 +26,7 @@ Endpoint
 
 ## Использования внешнего API в [команде](Команды)
 
-<img width="3024" height="1964" alt="image" src="https://github.com/user-attachments/assets/06330810-8c72-434b-a19c-5e1d62ef7e68" />
-
+<img alt="api in command usage" src="https://github.com/user-attachments/assets/06330810-8c72-434b-a19c-5e1d62ef7e68" />
 
 ##  Просмотр
 На главной странице можно ознакомиться со списком внешних API.
