@@ -1,10 +1,22 @@
 ## Введение
 
-// todo
+| Поле    | Описание |
+| -------- | ------- |
+| name  | Уникальный идентифекатор стиля    |
+| description | Размер текста    |
+| parameters |     |
+| endpoint.url |     |
+| response alias | Декорация текста    |
+| method | Высота строки    |
+| required | Обязательно ли вызывать ендпоинт    |
 
 ## Описание данных
 
 <img src="https://github.com/user-attachments/assets/b115aae7-2c63-401e-b0c9-fd1ce4234ec3" />
+
+## Описание схемы и маппинга
+
+<img src="https://github.com/user-attachments/assets/bcf516d9-77a5-4504-9e22-482657f35100" />
 
 ## Маппинг скрипт и схема ответа
 
