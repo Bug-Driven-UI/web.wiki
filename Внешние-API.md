@@ -1,14 +1,23 @@
 ## Введение
 
+Внешний API
 | Поле    | Описание |
 | -------- | ------- |
-| name  | Уникальный идентифекатор стиля    |
-| description | Размер текста    |
+| name  |    |
+| description |    |
 | parameters |     |
+| response schema |    |
+| response mapping |    |
+| endpoints |    |
+
+Endpoint
+| Поле    | Описание |
+| -------- | ------- |
 | endpoint.url |     |
-| response alias | Декорация текста    |
-| method | Высота строки    |
-| required | Обязательно ли вызывать ендпоинт    |
+| endpoint.response-alias |    |
+| endpoint.method |     |
+| endpoint.timeout |    |
+| endpoint.required |    |
 
 ## Описание данных
 
