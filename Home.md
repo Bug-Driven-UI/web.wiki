@@ -1,3 +1,13 @@
+# Общее
+
+С документацией каждого отдельного репозитория можно ознакомиться по ссылкам в корневом readme или в папке docs:
+- бэкенд https://github.com/Bug-Driven-UI/Backend
+- android https://github.com/Bug-Driven-UI/Android-BDUI-X
+- IOS https://github.com/Bug-Driven-UI/iOS-BDUI-X 
+- WEB https://github.com/Bug-Driven-UI/web
+
+Также велась [доска](https://github.com/orgs/Bug-Driven-UI/projects/1) с задачами для понимания текущего прогресса и следующих работ.
+
 # Админка
 
 Backend-driven UI - подход описание интерфейсов, при котором бизнес‑логика и конфигурации экранов управляются на сервере, а клиенты получают готовые описания.
