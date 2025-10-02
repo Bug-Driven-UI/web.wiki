@@ -22,7 +22,7 @@ Backend-driven UI - подход описание интерфейсов, при
 3. Dynamic column/row - принимают шаблон, который будет рендериться для массива данных с API.
 4. Stateful component - компонент для реализации условной логики, принимает условия и соответствующие дочерние компоненты.
 
-<img src="https://github.com/user-attachments/assets/ead8d2d6-0d9b-49bb-a8e5-e40371e5bea2" />
+<img alt="mapping and schema" src="https://github.com/user-attachments/assets/bcf516d9-77a5-4504-9e22-482657f35100" />
 
 # Описание контрактов с внешними API
 
