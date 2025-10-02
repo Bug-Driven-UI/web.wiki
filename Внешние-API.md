@@ -4,7 +4,7 @@
 
 ## Описание данных
 
-<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/b115aae7-2c63-401e-b0c9-fd1ce4234ec3" />
+<img src="https://github.com/user-attachments/assets/b115aae7-2c63-401e-b0c9-fd1ce4234ec3" />
 
 ## Маппинг скрипт и схема ответа
 
