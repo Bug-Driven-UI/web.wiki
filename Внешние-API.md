@@ -21,12 +21,12 @@ Endpoint
 
 ## Описание данных
 
-<img src="https://github.com/user-attachments/assets/b115aae7-2c63-401e-b0c9-fd1ce4234ec3" />
-<img src="https://github.com/user-attachments/assets/bcf516d9-77a5-4504-9e22-482657f35100" />
+<img alt="general info" src="https://github.com/user-attachments/assets/b115aae7-2c63-401e-b0c9-fd1ce4234ec3" />
+<img alt="schema and mapping" src="https://github.com/user-attachments/assets/bcf516d9-77a5-4504-9e22-482657f35100" />
 
 ## Использования внешнего API в [команде](Команды)
 
-// todo
+<img alt="api in command usage" src="https://github.com/user-attachments/assets/a7820bb1-62ab-4e59-9e49-bee6735c8549" />
 
 ##  Просмотр
 На главной странице можно ознакомиться со списком внешних API.
