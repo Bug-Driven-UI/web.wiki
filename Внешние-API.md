@@ -9,7 +9,7 @@ External API
 | description |  Описание   |
 | parameters[] |  Обязательные параметры, необходимые для выполнения запросов к API   |
 | response mapping |  Скрипт на JavaScript для маппинга данных пришедших с API в готовый к отображению формат, данные в скрипте будут доступны по алиасу указанному в endpoint.responseAlias  |
-| response schema |  Схема данных к которому приводится ответ от API с помощью mapping скрипта  |
+| response schema |  Схема данных, к которой приводится ответ от API с помощью mapping скрипта  |
 | endpoints[] |  Ендпоинты, которые используются со внешнего API  |
 
 Endpoint
